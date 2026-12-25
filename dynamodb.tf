@@ -1,6 +1,4 @@
-provider "aws" {
-    region = var.aws_region
-}
+# Defines the specifications of the DynamoDB Table. 
 
 resource "aws_dynamodb_table" "audits" {
   name           = "${var.project_name}-audits"
